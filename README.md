@@ -113,7 +113,7 @@ AI could become an important tool for improving cybersecurity, but it could also
 
 **Presentation Title:** Can AI Break Encryption? The Future of Digital Privacy and Cybersecurity
 
-**YouTube Link:** [To be added]
+**YouTube Link:** https://youtu.be/m15lUKro-34
 
 ---
 
